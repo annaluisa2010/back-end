@@ -1,31 +1,29 @@
 body {
-    font-family: Arial, sans-serif;
-    background: #10121a;
-    color: white;
-    margin: 0;
-}
-
-.container {
-    max-width: 700px;
-    margin: 40px auto;
-    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    background: #bdf5f7;
+    color: #f7c061;
+    background-image: url("fundo.png");
     text-align: center;
 }
 
-h1, h2 {
-    color: #39ff88;
+
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    color: #fea8ea;
 }
 
 .subtitulo, .rodape {
-    color: #aaa;
+    color: #ffc3f9;
 }
 
 .formulario {
-    background: #1c202c;
+    background: #fff6d0;
     padding: 25px;
     border-radius: 10px;
     text-align: left;
 }
+
 
 label {
     display: block;
@@ -40,21 +38,21 @@ input, select, button {
 }
 
 input, select {
-    background: #10121a;
-    color: white;
-    border: 1px solid #444;
+    background: #ffd5bd;
+    color: #f0bb7a;
+    border: 1px solid #fdc181;
 }
 
 button {
     margin-top: 20px;
-    background: #39ff88;
+    background: #deffb4;
     border: none;
     font-weight: bold;
     cursor: pointer;
 }
 
 button:hover {
-    background: #20d96d;
+    background: #9df1af;
 }
 
 /* Tabela styles */
@@ -66,7 +64,7 @@ table {
 
 th, td {
     padding: 10px 5px;
-    border-bottom: 1px solid #444;
+    border-bottom: 1px solid #dff9eb;
     text-align: left;
 }
 
@@ -78,10 +76,50 @@ th {
     display: block;
     margin-top: 20px;
     padding: 12px;
-    background: #39ff88;
+    background: #9fffb3;
     color: #10121a;
     text-decoration: none;
     text-align: center;
     border-radius: 5px;
     font-weight: bold;
+}
+h2 {
+     font-family: 'Times New Roman', Times, serif;
+     color: #93bbff;
+}
+.box {
+    
+    background: #fff6d0;
+    width: 850px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(44, 28, 43, 0.3);
+    
+}
+.container{
+ background: #fff6d0;
+    width: 850px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(44, 28, 43, 0.3);
+}
+.box3{
+        background: #fff6d0;
+    width: 850px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(44, 28, 43, 0.3);
+    
+}
+.box4{
+        background: #fff6d0;
+    width: 800px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(44, 28, 43, 0.3);
+
 }

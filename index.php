@@ -14,7 +14,7 @@ if (!isset($_SESSION["usuario"])) {
 
 <head>
     <meta charset="UTF-8">
-    <title>Estoque Fácil</title>
+    <title>Bicho Bom</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -22,17 +22,17 @@ if (!isset($_SESSION["usuario"])) {
 
     <div class="container">
 
-        <h1>Estoque Fácil</h1>
+        <h1>Bicho Bom 🐶</h1>
 
         <h2>Bem-vindo, <?php echo $_SESSION["usuario"]; ?>!</h2>
 
         <p>Você está conectado ao sistema.</p>
 
-        <a href="cadastrar.html">Cadastrar produto</a>
+        <a href="cadastrar.html">Cadastrar Pet</a>
 
         <br><br>
 
-        <a href="listar.php">Listar produtos</a>
+        <a href="listar.php">Listar Pets</a>
 
         <br><br>
 

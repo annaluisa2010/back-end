@@ -15,7 +15,7 @@ $resultado = $conexao->query($sql);
 
 <head>
     <meta charset="UTF-8">
-    <title>Produtos | Estoque Fácil</title>
+    <title>Pets | Bicho Bom</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -23,12 +23,12 @@ $resultado = $conexao->query($sql);
 
     <div class="container">
 
-        <h1>Estoque Fácil</h1>
-        <p class="subtitulo">Produtos cadastrados na loja</p>
+        <h1>Bicho Bom</h1>
+        <p class="subtitulo">Pets Cadastrados no Pet Shop</p>
 
         <div class="formulario">
 
-            <h2>Lista de Produtos</h2>
+            <h2>Lista de Pets</h2>
 
             <form action="listar.php" method="GET">
                 <input type="text" name="pesquisa"
@@ -41,10 +41,9 @@ $resultado = $conexao->query($sql);
                 <tr>
                     <th>ID</th>
                     <th>Imagem</th>
-                    <th>Produto</th>
-                    <th>Categoria</th>
+                    <th>Nome</th>
+                    <th>Serviço</th>
                     <th>Preço</th>
-                    <th>Quantidade</th>
                     <th>Ação</th>
                 </tr>
 
